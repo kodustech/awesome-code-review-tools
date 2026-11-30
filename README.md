@@ -51,6 +51,7 @@ _Tools focusing specifically on vulnerabilities, SAST, and secure code review._
 - **[CodeQL](https://codeql.github.com)** — GitHub's semantic code analysis engine for finding vulnerabilities across codebases.
 - **[Bandit](https://github.com/PyCQA/bandit)** — Security-focused static analyzer designed to find common issues in Python code.
 - **[Brakeman](https://brakemanscanner.org)** — Static analysis security tool for Ruby on Rails applications.
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle)** — Local-first AI agent quality gate: staged-diff secret scanning, destructive-command safety checks, mutation testing, flaky-test detection; blocks a merge when the gate fails. Install: `npx soloknuckle check`.
 
 ## IDE Assistants & Copilots
 
