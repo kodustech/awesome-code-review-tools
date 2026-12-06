@@ -31,6 +31,8 @@ _Note: This list is not intended to compare tools; as maintainers of Kodus, we a
 
 - **[Cursor Bugbot](https://cursor.com/bugbot)** — AI-powered PR review that runs automatically to catch real bugs and security issues with a low false-positive rate.
 
+- **[CodePanel](https://codepanel.ai)** — A panel of AI models reviews each GitHub pull request in parallel and posts one consolidated review. Your coding agent then reads each finding over MCP, fixes or rebuts it, and rates it. Runs on your own model provider keys or prepaid credits; needs a paid plan.
+
 ## Static Analysis & Linters
 
 _Traditional and AI-enhanced tools for enforcing code quality, style, and correctness._
