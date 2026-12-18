@@ -31,6 +31,8 @@ _Note: This list is not intended to compare tools; as maintainers of Kodus, we a
 
 - **[Cursor Bugbot](https://cursor.com/bugbot)** — AI-powered PR review that runs automatically to catch real bugs and security issues with a low false-positive rate.
 
+- **[ReviewRouter](https://github.com/777genius/review-router-ai)** — AI code review that is free to start and self-hostable, with reviews up to 9.5x faster and 14.7x fewer tokens than a general-purpose agent (upstream OpenCodeReview benchmark). A dashboard manages review memory, skills, MCP tools and statistics.
+
 ## Static Analysis & Linters
 
 _Traditional and AI-enhanced tools for enforcing code quality, style, and correctness._
